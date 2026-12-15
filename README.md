@@ -1,10 +1,21 @@
+<!-- portfolio
+title: DV ONE | Aviation Institute Management
+category: Desktop application
+badge: 🖥️ JavaFX Desktop System
+summary: A management application for an aviation academy, covering student records, batches and the day-to-day administrative workflow — backed by a local SQLite database through Hibernate.
+tags: Java, JavaFX, Hibernate, SQLite
+link: https://github.com/pravinga513/DV-One
+linktext: View on GitHub
+-->
 # DV-ONE — Aviation Institute Management Suite
 
 DV-ONE is a Java desktop application project designed to organize the academic and administrative operations of an aviation training institute. It brings cadet records, batches, attendance, fee tracking, staff information, ID cards, certificates and system configuration into one management suite.
 
 The interface uses a dark, aviation-inspired visual theme with a centralized navigation desk and dedicated workspaces for institute operations.
 
-> **Project status:** Portfolio / academic project. Screenshots show the application interface and example records. They do not, by themselves, establish that every workflow is production-ready. Confirm the implementation status of each feature against the current source code before making release or deployment claims.
+[GitHub Repository](https://github.com/pravinga513/DV-One) · [Portfolio](https://portfolio.pg513.in/)
+
+> **Repository note:** This repository hosts the project overview and interface screenshots. The application source code and installers are not included here, so the screenshots are visual documentation of the suite's workspaces and sample records.
 
 ## Application Preview
 
@@ -58,7 +69,7 @@ The interface uses a dark, aviation-inspired visual theme with a centralized nav
 
 ## Key Areas
 
-Based on the screens shown in this repository, the application includes these workspaces:
+The screens in this repository cover these workspaces:
 
 - **Dashboard** — operational overview, enrolled cadets, active cohorts, receivables, compliance reminders and visual summaries.
 - **Cadets** — cadet directory, filters, profile details, dossier view and quick actions.
@@ -69,9 +80,7 @@ Based on the screens shown in this repository, the application includes these wo
 - **Staff & Faculty** — staff directory, roles, departments, signatories and staff dossier preview.
 - **System Settings** — institute profile, roll-number configuration, logos and seals, accounts, storage, security, users and permissions, and audit ledger.
 
-## Technology
-
-The project documentation identifies the following stack:
+## Technology Stack
 
 | Area | Technology |
 |---|---|
@@ -79,53 +88,43 @@ The project documentation identifies the following stack:
 | Desktop UI | JavaFX |
 | UI markup | FXML |
 | UI styling | CSS |
+| ORM | Hibernate |
 | Local database | SQLite |
-| Build | Apache Maven |
+| Build tooling | Apache Maven |
 
-Update this list if the current `pom.xml` or source code uses a different version or additional libraries. Avoid listing dependencies that are not actually included in the repository.
+## Repository Structure
 
-## Getting Started
-
-### Prerequisites
-
-- JDK version required by the project configuration
-- Apache Maven
-- Windows desktop environment (as shown in the supplied application screenshots)
-
-### Clone the repository
-
-```bash
-git clone <YOUR-REPOSITORY-URL>
-cd <YOUR-REPOSITORY-FOLDER>
+```text
+DV-One/
+├── README.md
+└── docs/
+    └── screenshots/
+        ├── accounts-fees.png
+        ├── attendance-register.png
+        ├── audit-ledger.png
+        ├── batches-roster.png
+        ├── brand-assets-signatories.png
+        ├── cadet-dossier.png
+        ├── cadets-directory.png
+        ├── certificate-studio.png
+        ├── certificates-registry.png
+        ├── dashboard.png
+        ├── id-card-print-preview.png
+        ├── id-card-studio.png
+        ├── login.png
+        ├── staff-faculty.png
+        └── system-configuration.png
 ```
 
-### Build
-
-```bash
-mvn clean package
-```
-
-### Run
-
-Use the run configuration documented in the repository. If the Maven JavaFX plugin is configured, the command may be:
-
-```bash
-mvn javafx:run
-```
-
-If this command is not configured, use the launch method specified by the project's `pom.xml` and source documentation.
-
-## Repository Screenshots
-
-All application screenshots are stored in [`docs/screenshots/`](docs/screenshots/). They are embedded above and can also be opened individually from that folder.
+All application screenshots are stored in [`docs/screenshots/`](docs/screenshots/) and embedded above.
 
 ## Author
 
 **Pravin Gaikwad**
 
-- LinkedIn: [pravinga513](https://www.linkedin.com/in/pravinga513/)
-- Website: [pg513.in](https://pg513.in)
+- Portfolio: [portfolio.pg513.in](https://portfolio.pg513.in/)
 - GitHub: [@pravinga513](https://github.com/pravinga513)
+- LinkedIn: [pravinga513](https://www.linkedin.com/in/pravinga513/)
 
 ---
 
